@@ -22,7 +22,7 @@ jobs:
       - name: Read and validate manifest
         id: manifest
         run: |
-          jq -e . sas-index-inspector/manifest.json > /dev/null
+          jq -e . manifest.json > /dev/null
           version=$(jq -r .version sas-index-inspector/manifest.json)
           echo "version=$version" >> "$GITHUB_OUTPUT"
 
