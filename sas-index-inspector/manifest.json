@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "SAS – Inspecteur d'index",
+  "version": "1.4.0",
+  "description": "Affiche, sur chaque carte de la recherche SAS, les champs SAS de l'index de recherche (participation, surréservation, interfaçage…).",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://sas.integration.santefr.esante.gouv.fr/*",
+        "https://sas.sante.fr/*"
+      ],
+      "js": [
+        "inject.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://sas.integration.santefr.esante.gouv.fr/*",
+        "https://sas.sante.fr/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
