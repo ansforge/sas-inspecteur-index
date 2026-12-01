@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "SAS – Inspecteur d'index",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Affiche, sur chaque carte de la recherche SAS, les champs SAS de l'index de recherche (participation, surréservation, interfaçage…).",
   "content_scripts": [
     {
