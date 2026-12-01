@@ -3,9 +3,9 @@ name: Package Chrome extension
 on:
   push:
     branches: [main]
-    paths: ["sas-index-inspector/**"]
+    paths: ["manifest.json"]
   pull_request:
-    paths: ["sas-index-inspector/**"]
+    paths: ["manifest.json"]
   workflow_dispatch:
 
 permissions:
@@ -23,7 +23,7 @@ jobs:
         id: manifest
         run: |
           jq -e . manifest.json > /dev/null
-          version=$(jq -r .version sas-index-inspector/manifest.json)
+          version=$(jq -r .version manifest.json)
           echo "version=$version" >> "$GITHUB_OUTPUT"
 
       - name: Create zip (manifest at archive root)
